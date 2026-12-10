@@ -2,12 +2,11 @@
 <html lang="en-US">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+        <title>UIUX Lab</title>
         <meta
             name="description"
             content="Creating free and premium tools and custom solutions to build real-world digital products. Exploring small improvements that make a big difference.">
-        <meta name="generator" content="Makelier">
-        <title>UIUX Lab</title>
         <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
         <link rel="shortcut icon" href="./assets/images/favicon/favicon-32x32.png">
         <link rel="apple-touch-icon" sizes="57x57" href="./assets/images/favicon/apple-touch-icon-57x57.png">
@@ -64,7 +63,7 @@
 
             };
         </script>
-        <link rel="stylesheet" href="./assets/studio-zqTiPj1y.css">
+        <link rel="stylesheet" href="./assets/studio-DJ8A1LDu.css">
     </head>
     <body class="mkl-page mkl-studio-page">
         <main class="mkl-page-main">
@@ -181,6 +180,80 @@
                 </nav>
                 <button id="large-island-back-btn" class="large-island-back-btn" type="button">EXIT</button>
                 <button id="blog-castle-back-btn" class="blog-castle-back-btn" type="button">EXIT</button>
+                <div id="far-arpg-hud" class="arpg-hud">
+                    <div class="arpg-hud__score">
+                        <div class="arpg-hud__score-row"><span>SCORE</span><strong id="far-arpg-score-val">0</strong></div>
+                        <div class="arpg-hud__hp">
+                            <div class="arpg-hud__hp-label"><span>HP</span><span id="far-arpg-hp-text">100 / 100</span></div>
+                            <div class="arpg-hud__hp-track">
+                                <div id="far-arpg-hp-fill" class="arpg-hud__hp-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="far-arpg-gameover" class="arpg-hud__gameover">GAME OVER</div>
+                    <div class="arpg-hud__dpad">
+                        <div class="arpg-hud__key arpg-hud__key--empty"></div>
+                        <div class="arpg-hud__key" data-key="forward">↑</div>
+                        <div class="arpg-hud__key arpg-hud__key--empty"></div>
+                        <div class="arpg-hud__key" data-key="left">←</div>
+                        <div class="arpg-hud__key" data-key="backward">↓</div>
+                        <div class="arpg-hud__key" data-key="right">→</div>
+                    </div>
+                    <div class="arpg-hud__actions">
+                        <div class="arpg-hud__circle" data-key="jump"><span>SPACE</span><span>JUMP</span></div>
+                        <div class="arpg-hud__circle" data-key="z"><span>Z</span><span>ATTACK</span></div>
+                    </div>
+                </div>
+                <div id="mobile-exterior-controls" class="mobile-exterior-controls">
+                    <button
+                        type="button"
+                        class="mobile-exterior-controls__btn"
+                        data-control="zoom-in"
+                        aria-label="Zoom In">▲</button>
+                    <div class="mobile-exterior-controls__yaw">
+                        <button
+                            type="button"
+                            class="mobile-exterior-controls__btn"
+                            data-control="rotate-left"
+                            aria-label="Rotate Left">◀</button>
+                        <button
+                            type="button"
+                            class="mobile-exterior-controls__btn"
+                            data-control="zoom-out"
+                            aria-label="Zoom Out">▼</button>
+                        <button
+                            type="button"
+                            class="mobile-exterior-controls__btn"
+                            data-control="rotate-right"
+                            aria-label="Rotate Right">▶</button>
+                    </div>
+                </div>
+                <div id="blog-archive">
+                    <section class="archive-plane archive-list-plane" aria-label="Blog archive">
+                        <div class="archive-panel">
+                            <p class="archive-kicker">Posts</p>
+                            <div class="archive-list" data-archive-list="true">
+                                <p class="archive-status">Opening the archive...</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="archive-plane archive-article-plane" aria-label="Article">
+                        <article class="archive-panel archive-article-panel">
+                            <header class="archive-article-header">
+                                <div class="archive-article-heading-group">
+                                    <h2 class="archive-heading" data-article-title="true"></h2>
+                                </div>
+                                <button
+                                    class="archive-close"
+                                    type="button"
+                                    data-archive-back="true"
+                                    aria-label="Return to archive">×</button>
+                            </header>
+                            <div class="archive-article-scroll" data-article-content="true"></div>
+                            <footer class="archive-footer"><span data-article-date="true"></span><span>By <span data-article-author="true"></span>| Category: <span data-article-cat="true"></span></span></footer>
+                        </article>
+                    </section>
+                </div>
             </main>
         </main>
         <script type="module" src="./assets/studio.js"></script>
