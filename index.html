@@ -67,7 +67,7 @@
 
             };
         </script>
-        <link rel="stylesheet" href="./assets/studio-B-opcZVD.css">
+        <link rel="stylesheet" href="./assets/studio-BIlpNfG2.css">
     </head>
     <body class="mkl-page mkl-studio-page">
         <main class="mkl-page-main">
@@ -197,15 +197,35 @@
                     <div id="far-arpg-gameover" class="arpg-hud__gameover">GAME OVER</div>
                     <div class="arpg-hud__dpad">
                         <div class="arpg-hud__key arpg-hud__key--empty"></div>
-                        <div class="arpg-hud__key" data-key="forward">↑</div>
+                        <div class="arpg-hud__key arpg-hud__key--up" data-key="forward">
+                            <svg class="arpg-hud__arrow-svg" viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12,3 21,13 15.5,13 15.5,21 8.5,21 8.5,13 3,13"></polygon>
+                            </svg>
+                            <span class="arpg-hud__letter">W</span>
+                        </div>
                         <div class="arpg-hud__key arpg-hud__key--empty"></div>
-                        <div class="arpg-hud__key" data-key="left">←</div>
-                        <div class="arpg-hud__key" data-key="backward">↓</div>
-                        <div class="arpg-hud__key" data-key="right">→</div>
+                        <div class="arpg-hud__key arpg-hud__key--left" data-key="left">
+                            <svg class="arpg-hud__arrow-svg" viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="3,12 13,3 13,8.5 21,8.5 21,15.5 13,15.5 13,21"></polygon>
+                            </svg>
+                            <span class="arpg-hud__letter">A</span>
+                        </div>
+                        <div class="arpg-hud__key arpg-hud__key--down" data-key="backward">
+                            <svg class="arpg-hud__arrow-svg" viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12,21 21,11 15.5,11 15.5,3 8.5,3 8.5,11 3,11"></polygon>
+                            </svg>
+                            <span class="arpg-hud__letter">S</span>
+                        </div>
+                        <div class="arpg-hud__key arpg-hud__key--right" data-key="right">
+                            <svg class="arpg-hud__arrow-svg" viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="21,12 11,3 11,8.5 3,8.5 3,15.5 11,15.5 11,21"></polygon>
+                            </svg>
+                            <span class="arpg-hud__letter">D</span>
+                        </div>
                     </div>
                     <div class="arpg-hud__actions">
                         <div class="arpg-hud__circle" data-key="jump"><span>SPACE</span><span>JUMP</span></div>
-                        <div class="arpg-hud__circle" data-key="z"><span>Z</span><span>ATTACK</span></div>
+                        <div class="arpg-hud__circle" data-key="z"><span>Z/J</span><span>ATTACK</span></div>
                     </div>
                 </div>
                 <div id="mobile-exterior-controls" class="mobile-exterior-controls">
