@@ -1,0 +1,23 @@
+{
+  "../../virtual:auto-entry": {
+    "file": "assets/chunks/_virtual_auto-entry.js",
+    "name": "_virtual_auto-entry",
+    "src": "../../virtual:auto-entry",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/pages/studio/index.tsx"
+    ]
+  },
+  "src/pages/studio/index.tsx": {
+    "file": "assets/studio.js",
+    "name": "studio",
+    "src": "src/pages/studio/index.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "../../virtual:auto-entry"
+    ],
+    "css": [
+      "assets/studio-B-opcZVD.css"
+    ]
+  }
+}

@@ -23,7 +23,6 @@
 
             var postsData = './data/posts.json';
 
-
             var siteConfig = {
                 aboutHint: 'Let us briefly introduce ourselves.',
                 worksHint: 'What products have we created?',
@@ -58,12 +57,17 @@
                     overCastleDoor: 'Click the door to enter the castle',
                     warpGateFirst: 'Click warp gate to enter'
                 },
-                worksAuto: 8000
-                // bridgeChat: []
+                worksAuto: 8000,
+                // bridgeChat: [],
+                audios: {
+                    bgm: {
+                        farIsland: './assets/audios/bgm/boss.mp3'
+                    }
+                }
 
             };
         </script>
-        <link rel="stylesheet" href="./assets/studio-BV5ufcIW.css">
+        <link rel="stylesheet" href="./assets/studio-B-opcZVD.css">
     </head>
     <body class="mkl-page mkl-studio-page">
         <main class="mkl-page-main">
@@ -254,6 +258,14 @@
                         </article>
                     </section>
                 </div>
+                <div id="far-boss-hud">
+                    <div class="far-boss-name">Boss</div>
+                    <div class="far-boss-track">
+                        <div class="far-boss-fill"></div>
+                    </div>
+                    <div class="far-boss-value">1000 / 1000</div>
+                </div>
+                <div id="far-victory">Congratulations!</div>
             </main>
         </main>
         <script type="module" src="./assets/studio.js"></script>
