@@ -61,13 +61,18 @@
                 // bridgeChat: [],
                 audios: {
                     bgm: {
-                        farIsland: './assets/audios/bgm/boss.mp3'
+                        farIsland: ['./assets/audios/bgm/l1.mp3', './assets/audios/bgm/l2.mp3', './assets/audios/bgm/l3.mp3']
                     }
-                }
+                },
+                bossName: [
+                    'Hellbringer',
+                    'Death Magician',
+                    'THE GOD EYE'
+                ]
 
             };
         </script>
-        <link rel="stylesheet" href="./assets/studio-BU33LdvY.css">
+        <link rel="stylesheet" href="./assets/studio-Bn1mHpM1.css">
     </head>
     <body class="mkl-page mkl-studio-page">
         <main class="mkl-page-main">
@@ -302,13 +307,23 @@
                     </section>
                 </div>
                 <div id="far-boss-hud">
-                    <div class="far-boss-name">Boss</div>
+                    <div class="far-boss-name" id="far-boss-name">Boss</div>
                     <div class="far-boss-track">
                         <div class="far-boss-fill"></div>
                     </div>
                     <div class="far-boss-value">1000 / 1000</div>
                 </div>
                 <div id="far-victory">Congratulations!</div>
+                <div id="far-level-ui" class="far-level-ui">
+                    <div id="far-level-banner" class="far-level-banner" aria-live="polite">
+                        <div id="far-level-banner-title" class="far-level-banner__title"></div>
+                        <div id="far-level-banner-sub" class="far-level-banner__sub"></div>
+                    </div>
+                    <div id="far-death-btns" class="far-death-btns">
+                        <button id="far-btn-replay" type="button" class="far-btn">Replay</button>
+                        <button id="far-btn-back" type="button" class="far-btn">Back</button>
+                    </div>
+                </div>
             </main>
         </main>
         <script type="module" src="./assets/studio.js"></script>
