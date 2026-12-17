@@ -61,18 +61,19 @@
                 // bridgeChat: [],
                 audios: {
                     bgm: {
-                        farIsland: ['./assets/audios/bgm/l1.mp3', './assets/audios/bgm/l2.mp3', './assets/audios/bgm/l3.mp3', './assets/audios/bgm/vic.mp3']
+                        farIsland: ['./assets/audios/bgm/l1.mp3', './assets/audios/bgm/l2.mp3', './assets/audios/bgm/l3.mp3', './assets/audios/bgm/l4.mp3', './assets/audios/bgm/vic.mp3']
                     }
                 },
                 bossName: [
                     'Hellbringer',
                     'Death Magician',
+                    'Dark Knight',
                     'THE GOD EYE'
                 ]
 
             };
         </script>
-        <link rel="stylesheet" href="./assets/studio-BCgiBunN.css">
+        <link rel="stylesheet" href="./assets/studio-YaF8MHJK.css">
     </head>
     <body class="mkl-page mkl-studio-page">
         <main class="mkl-page-main">
@@ -312,6 +313,20 @@
                         <div class="far-boss-fill"></div>
                     </div>
                     <div class="far-boss-value">1000 / 1000</div>
+                    <div class="dark-knight-split-hud" id="darkKnightSplitHud">
+                        <div class="dk-bar-row dk-bar-row2">
+                            <div class="dk-bar-info"><span>DARK KNIGHT</span><span id="darkKnightValue">100 / 100</span></div>
+                            <div class="dk-bar-track">
+                                <div class="dk-bar-fill" id="darkKnightFill"></div>
+                            </div>
+                        </div>
+                        <div class="dk-bar-row dk-bar-row1">
+                            <div class="dk-bar-info"><span>DARK MOUNT</span><span id="darkMountValue">100 / 100</span></div>
+                            <div class="dk-bar-track">
+                                <div class="dk-bar-fill" id="darkMountFill"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <div id="far-victory">Congratulations!</div>
                 <div id="far-level-ui" class="far-level-ui">
